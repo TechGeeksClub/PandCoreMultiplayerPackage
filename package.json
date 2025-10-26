@@ -1,0 +1,28 @@
+{
+  "name": "com.hamzaelif.pandcore-multiplayer",
+  "version": "1.0.0",
+  "displayName": "PandCore Multiplayer",
+  "description": "Unity Multiplayer Package - A comprehensive multiplayer solution for Unity projects",
+  "unity": "6000.0",
+  "keywords": [
+    "multiplayer",
+    "network",
+    "unity"
+  ],
+  "author": {
+    "name": "Hamza Elif",
+    "email": "your.email@example.com",
+    "url": "https://github.com/HamzaElif"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HamzaElif/PandCoreMultiplayerPackage.git"
+  },
+  "dependencies": {
+    "com.unity.inputsystem": "1.14.2",
+    "com.unity.multiplayer.center": "1.0.0",
+    "com.unity.render-pipelines.universal": "17.2.0"
+  },
+  "samples": []
+}
+
